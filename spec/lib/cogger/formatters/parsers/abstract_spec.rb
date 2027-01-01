@@ -8,7 +8,7 @@ RSpec.describe Cogger::Formatters::Parsers::Abstract do
   describe "#call" do
     it "fails when not implemented" do
       expectation = proc { parser.call "" }
-      expect(&expectation).to raise_error(NoMethodError, /must be implemented/)
+      expect(&expectation).to raise_error(AbstractMethodError, /must be implemented/)
     end
   end
 end
